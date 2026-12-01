@@ -50,3 +50,7 @@
 - @Tai_n08
 
 Thanks to everyone who contributed to development and testing.
+
+## Installation
+
+[Flashing Guide](https://github.com/dewil-dev/evolution_gale_releases/blob/main/INSTALLATION.md)
